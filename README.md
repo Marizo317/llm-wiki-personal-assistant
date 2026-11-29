@@ -1,0 +1,101 @@
+# Karpathy's LLM Wiki as a Personal Assistant: Design, Implementation and a Six-Month Field Study
+
+🇬🇧 English · [🇪🇸 Español](#-español)
+
+> **Status:** research in progress. No files published yet. This page describes the study and what will be released.
+
+## Abstract
+This is an applied research project on **Andrej Karpathy's *LLM Wiki* pattern**: a large language model that builds and maintains its own knowledge base as plain Markdown files, instead of rediscovering everything in every conversation. The question is whether this pattern, extended with a gradual learning loop, can work as a **personal work assistant** for a non-developer, and how much it actually helps.
+
+Over the past month I designed and implemented the system with Claude. For the next five months I will use it every day in a real job, **measuring and correcting it**, to complete half a year of work. All work data is private; only the method and the results will be shared.
+
+## Research questions
+1. Can the LLM Wiki pattern serve as long-term memory for a personal work assistant used by someone who does not program?
+2. Does a **gradual learning loop** (the assistant asks one or two concrete questions after each task, and treats what it is told as context unless the user declares it a fixed rule) reduce corrections over time?
+3. How much does it change the quality and the time of real deliverables?
+
+## Implementation
+- **Three layers (Karpathy):** raw sources → wiki pages maintained by the LLM → a schema file with the rules.
+- **Git as memory and undo:** every change is versioned and reversible.
+- **Extensions added in this project:**
+  - gradual review of the knowledge base through concrete questions inside normal work;
+  - "context is not a rule": only the user turns context into fixed rules;
+  - the human stays in charge: nothing is sent on the user's behalf, company tools are read-only, analyses are defined by the user;
+  - a separate page of "what matters" for each part of the work, learned over time;
+  - a single **starter file** that lets an LLM interview a new user and build their own assistant from scratch.
+
+## Method (six months)
+- **Month 1 (done):** design, implementation, first formats and rules. Baseline.
+- **Months 2–6:** daily use in a real job, with weekly metrics:
+  - deliverables right the first time;
+  - rounds of correction per deliverable;
+  - repeated corrections (memory failures);
+  - errors caught in time;
+  - tasks that slipped;
+  - time per task, before vs. after (user estimate).
+- **Limitations stated up front:** a single user, no control group, time figures are self-reported.
+
+## Expected outputs
+- An honest case study with the results, including what did not work.
+- If the results are good and there is interest: an **open-source release** of the starter file, templates and lessons learned, fully anonymised (no work, company or personal data).
+
+Follow the repository to see the progress.
+
+## Progress log
+Updated weekly (Saturdays). Only method and aggregate results; no work data.
+
+| Week | Update |
+|---|---|
+| Week 0 · 29 Nov 2026 | Month 1 closed: system designed and implemented. Gradual review loop, "context is not a rule", per-area "what matters" pages, metrics folder and starter file in place. Baseline: a full report used to take several hours. Measurement starts now. |
+
+---
+
+## 🇪🇸 Español
+
+# El LLM Wiki de Karpathy como asistente personal: diseño, implementación y un estudio de campo de seis meses
+
+> **Estado:** investigación en curso. Todavía no hay archivos publicados. Esta página describe el estudio y lo que se publicará.
+
+## Resumen
+Este es un proyecto de investigación aplicada sobre el **patrón *LLM Wiki* de Andrej Karpathy**: un modelo de lenguaje que construye y mantiene su propia base de conocimiento en archivos de texto (Markdown), en vez de redescubrirlo todo en cada conversación. La pregunta es si este patrón, ampliado con un ciclo de aprendizaje gradual, puede funcionar como **asistente personal de trabajo** para alguien que no programa, y cuánto ayuda de verdad.
+
+Durante el último mes he diseñado e implementado el sistema con Claude. Durante los próximos cinco meses lo usaré cada día en un trabajo real, **midiéndolo y corrigiéndolo**, hasta completar medio año. Todos los datos del trabajo son privados; solo se compartirán el método y los resultados.
+
+## Preguntas de investigación
+1. ¿Puede el patrón LLM Wiki servir como memoria a largo plazo de un asistente personal de trabajo que usa alguien que no programa?
+2. ¿Un **ciclo de aprendizaje gradual** (el asistente hace una o dos preguntas concretas después de cada tarea y trata lo que se le cuenta como contexto, salvo que el usuario diga que es regla fija) reduce las correcciones con el tiempo?
+3. ¿Cuánto cambia la calidad y el tiempo de las entregas reales?
+
+## Implementación
+- **Tres capas (Karpathy):** fuentes en bruto → páginas de wiki que mantiene el modelo → un archivo de esquema con las reglas.
+- **Git como memoria y como "deshacer":** cada cambio queda versionado y se puede revertir.
+- **Ampliaciones de este proyecto:**
+  - revisión gradual de la base de conocimiento con preguntas concretas dentro del trabajo normal;
+  - "el contexto no es una regla": solo el usuario convierte el contexto en reglas fijas;
+  - la persona manda: nada se envía en su nombre, las herramientas de la empresa son solo de lectura y los análisis los define el usuario;
+  - una página de "lo que importa" para cada parte del trabajo, aprendida con el tiempo;
+  - un único **archivo de arranque** que permite a un modelo entrevistar a un usuario nuevo y montarle su propio asistente desde cero.
+
+## Método (seis meses)
+- **Mes 1 (hecho):** diseño, implementación, primeros formatos y reglas. Punto de partida.
+- **Meses 2 a 6:** uso diario en un trabajo real, con métricas semanales:
+  - entregas que salen a la primera;
+  - rondas de corrección por entrega;
+  - correcciones repetidas (fallos de memoria);
+  - errores detectados a tiempo;
+  - tareas que se escapan;
+  - tiempo por tarea, antes frente a después (estimación del usuario).
+- **Limitaciones dichas desde el principio:** un solo usuario, sin grupo de comparación, y los tiempos son estimaciones propias.
+
+## Lo que se publicará
+- Un caso de estudio honesto con los resultados, incluido lo que no funcionó.
+- Si los resultados son buenos y hay interés: una **publicación en código abierto** del archivo de arranque, las plantillas y las lecciones aprendidas, totalmente anonimizada (sin datos del trabajo, de empresas ni de personas).
+
+Sigue el repositorio para ver cómo avanza.
+
+## Registro de avance
+Se actualiza cada semana (los sábados). Solo método y resultados agregados; ningún dato del trabajo.
+
+| Semana | Avance |
+|---|---|
+| Semana 0 · 29 nov 2026 | Cerrado el mes 1: sistema diseñado e implementado. En marcha la revisión gradual con preguntas, "el contexto no es una regla", las páginas de "lo que importa" de cada parte del trabajo, la carpeta de métricas y el archivo de arranque. Punto de partida: un informe completo llevaba varias horas. Empieza la medición. |
