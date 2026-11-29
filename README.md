@@ -9,7 +9,9 @@ This is an applied research project on **Andrej Karpathy's *LLM Wiki* pattern**:
 
 **About the author and the audience:** I do program (I study it at university), but the assistant is designed so that **people who do not program can also use it**: it is set up and maintained by talking to the AI, not by writing code.
 
-Over the past month I designed and implemented the system with Claude. For the next five months I will use it every day in a real job, **measuring and correcting it**, to complete half a year of work. All work data is private; only the method and the results will be shared.
+**Why this study:** the idea came up on **11 November 2026**: a "digital backup" of work for an AI, a library where everything is saved and kept up to date, so that nothing is lost and you don't need new skills or prompts every time. Most people are **not yet aware of the long-term impact** of giving an AI a memory like this, nor of how important it is to **measure it with a real study** instead of judging it by first impressions.
+
+Since then I designed and implemented the system with Claude. For the next five months I will use it every day in a real job, **measuring and correcting it**, to complete half a year of work. All work data is private; only the method and the results will be shared.
 
 ## Research questions
 1. Can the LLM Wiki pattern serve as long-term memory for a personal work assistant, in a way that works both for people who program and for people who do not?
@@ -73,7 +75,9 @@ Este es un proyecto de investigación aplicada sobre el **patrón *LLM Wiki* de 
 
 **Sobre el autor y para quién es:** sí programo (lo estudio en la universidad), pero el asistente está pensado para que **también lo pueda usar alguien que no programa**: se monta y se mantiene hablando con la IA, no escribiendo código.
 
-Durante el último mes he diseñado e implementado el sistema con Claude. Durante los próximos cinco meses lo usaré cada día en un trabajo real, **midiéndolo y corrigiéndolo**, hasta completar medio año. Todos los datos del trabajo son privados; solo se compartirán el método y los resultados.
+**Por qué este estudio:** la idea surgió el **11 de noviembre de 2026**: un "respaldo digital" del trabajo para una IA, una biblioteca donde todo queda guardado y al día, para que no se pierda nada y no haga falta crear skills ni prompts nuevos cada vez. La mayoría de la gente **todavía no es consciente del impacto a largo plazo** de darle a una IA una memoria así, ni de lo importante que es **medirlo con un estudio real** en vez de juzgarlo por la primera impresión.
+
+Desde entonces he diseñado e implementado el sistema con Claude. Durante los próximos cinco meses lo usaré cada día en un trabajo real, **midiéndolo y corrigiéndolo**, hasta completar medio año. Todos los datos del trabajo son privados; solo se compartirán el método y los resultados.
 
 ## Preguntas de investigación
 1. ¿Puede el patrón LLM Wiki servir como memoria a largo plazo de un asistente personal de trabajo, de forma que funcione tanto para quien programa como para quien no programa?
