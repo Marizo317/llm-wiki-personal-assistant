@@ -42,7 +42,7 @@ Over the past month I designed and implemented the system with Claude. For the n
 Follow the repository to see the progress.
 
 ## Progress log
-Updated weekly (Saturdays). Only method and aggregate results; no work data.
+Updated weekly (Friday evenings). Only method and aggregate results; no work data.
 
 | Week | Update |
 |---|---|
@@ -94,7 +94,7 @@ Durante el último mes he diseñado e implementado el sistema con Claude. Durant
 Sigue el repositorio para ver cómo avanza.
 
 ## Registro de avance
-Se actualiza cada semana (los sábados). Solo método y resultados agregados; ningún dato del trabajo.
+Se actualiza cada semana (los viernes por la tarde). Solo método y resultados agregados; ningún dato del trabajo.
 
 | Semana | Avance |
 |---|---|
