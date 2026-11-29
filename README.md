@@ -5,12 +5,14 @@
 > **Status:** research in progress. No files published yet. This page describes the study and what will be released.
 
 ## Abstract
-This is an applied research project on **Andrej Karpathy's *LLM Wiki* pattern**: a large language model that builds and maintains its own knowledge base as plain Markdown files, instead of rediscovering everything in every conversation. The question is whether this pattern, extended with a gradual learning loop, can work as a **personal work assistant** for a non-developer, and how much it actually helps.
+This is an applied research project on **Andrej Karpathy's *LLM Wiki* pattern**: a large language model that builds and maintains its own knowledge base as plain Markdown files, instead of rediscovering everything in every conversation. The question is whether this pattern, extended with a gradual learning loop, can work as a **personal work assistant** in a real job, and how much it actually helps.
+
+**About the author and the audience:** I do program (I study it at university), but the assistant is designed so that **people who do not program can also use it**: it is set up and maintained by talking to the AI, not by writing code.
 
 Over the past month I designed and implemented the system with Claude. For the next five months I will use it every day in a real job, **measuring and correcting it**, to complete half a year of work. All work data is private; only the method and the results will be shared.
 
 ## Research questions
-1. Can the LLM Wiki pattern serve as long-term memory for a personal work assistant used by someone who does not program?
+1. Can the LLM Wiki pattern serve as long-term memory for a personal work assistant, in a way that works both for people who program and for people who do not?
 2. Does a **gradual learning loop** (the assistant asks one or two concrete questions after each task, and treats what it is told as context unless the user declares it a fixed rule) reduce corrections over time?
 3. How much does it change the quality and the time of real deliverables?
 
@@ -57,12 +59,14 @@ Updated weekly (Friday evenings). Only method and aggregate results; no work dat
 > **Estado:** investigación en curso. Todavía no hay archivos publicados. Esta página describe el estudio y lo que se publicará.
 
 ## Resumen
-Este es un proyecto de investigación aplicada sobre el **patrón *LLM Wiki* de Andrej Karpathy**: un modelo de lenguaje que construye y mantiene su propia base de conocimiento en archivos de texto (Markdown), en vez de redescubrirlo todo en cada conversación. La pregunta es si este patrón, ampliado con un ciclo de aprendizaje gradual, puede funcionar como **asistente personal de trabajo** para alguien que no programa, y cuánto ayuda de verdad.
+Este es un proyecto de investigación aplicada sobre el **patrón *LLM Wiki* de Andrej Karpathy**: un modelo de lenguaje que construye y mantiene su propia base de conocimiento en archivos de texto (Markdown), en vez de redescubrirlo todo en cada conversación. La pregunta es si este patrón, ampliado con un ciclo de aprendizaje gradual, puede funcionar como **asistente personal de trabajo** en un trabajo real, y cuánto ayuda de verdad.
+
+**Sobre el autor y para quién es:** sí programo (lo estudio en la universidad), pero el asistente está pensado para que **también lo pueda usar alguien que no programa**: se monta y se mantiene hablando con la IA, no escribiendo código.
 
 Durante el último mes he diseñado e implementado el sistema con Claude. Durante los próximos cinco meses lo usaré cada día en un trabajo real, **midiéndolo y corrigiéndolo**, hasta completar medio año. Todos los datos del trabajo son privados; solo se compartirán el método y los resultados.
 
 ## Preguntas de investigación
-1. ¿Puede el patrón LLM Wiki servir como memoria a largo plazo de un asistente personal de trabajo que usa alguien que no programa?
+1. ¿Puede el patrón LLM Wiki servir como memoria a largo plazo de un asistente personal de trabajo, de forma que funcione tanto para quien programa como para quien no programa?
 2. ¿Un **ciclo de aprendizaje gradual** (el asistente hace una o dos preguntas concretas después de cada tarea y trata lo que se le cuenta como contexto, salvo que el usuario diga que es regla fija) reduce las correcciones con el tiempo?
 3. ¿Cuánto cambia la calidad y el tiempo de las entregas reales?
 
