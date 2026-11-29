@@ -13,6 +13,9 @@ This is an applied research project on **Andrej Karpathy's *LLM Wiki* pattern**:
 
 Since then I designed and implemented the system with Claude. For the next five months I will use it every day in a real job, **measuring and correcting it**, to complete half a year of work. All work data is private; only the method and the results will be shared.
 
+## What makes this study different
+Other people have already used Karpathy's LLM Wiki in real settings and written about it, but almost always as **programmers** or as **technical benchmarks**. This study is aimed at a **general audience**: the key is that it can also be used by **someone who does not program**, in an ordinary job. That opens it to many more people and many more niches, not only those who work in technology, and helps bring AI to a wider public. That is why it is measured in a common, everyday job, over six months announced in advance.
+
 ## Research questions
 1. Can the LLM Wiki pattern serve as long-term memory for a personal work assistant, in a way that works both for people who program and for people who do not?
 2. Does a **gradual learning loop** (the assistant asks one or two concrete questions after each task, and treats what it is told as context unless the user declares it a fixed rule) reduce corrections over time?
@@ -79,6 +82,9 @@ Este es un proyecto de investigación aplicada sobre el **patrón *LLM Wiki* de 
 **Por qué este estudio:** la idea surgió el **11 de noviembre de 2026**: un "respaldo digital" del trabajo para una IA, una biblioteca donde todo queda guardado y al día, para que no se pierda nada y no haga falta crear skills ni prompts nuevos cada vez. La mayoría de la gente **todavía no es consciente del impacto a largo plazo** de darle a una IA una memoria así, ni de lo importante que es **medirlo con un estudio real** en vez de juzgarlo por la primera impresión.
 
 Desde entonces he diseñado e implementado el sistema con Claude. Durante los próximos cinco meses lo usaré cada día en un trabajo real, **midiéndolo y corrigiéndolo**, hasta completar medio año. Todos los datos del trabajo son privados; solo se compartirán el método y los resultados.
+
+## En qué se diferencia este estudio
+Otras personas ya han usado el LLM Wiki de Karpathy en contextos reales y lo han contado, pero casi siempre como **programadores** o como **pruebas técnicas**. Este estudio está pensado para un **público más generalista**: la clave es que lo pueda usar también **una persona que no programa**, en un trabajo corriente. Así llega a muchas más personas y a muchos más nichos, no solo a quienes se dedican a la tecnología, y ayuda a llevar la IA a un público mayor. Por eso se mide en un trabajo común, del día a día, durante seis meses anunciados desde el principio.
 
 ## Preguntas de investigación
 1. ¿Puede el patrón LLM Wiki servir como memoria a largo plazo de un asistente personal de trabajo, de forma que funcione tanto para quien programa como para quien no programa?
