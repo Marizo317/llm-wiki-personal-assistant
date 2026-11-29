@@ -35,6 +35,7 @@ One of the main lines of the project: an assistant is only useful long-term if a
 - **A rule hierarchy and contradiction sweeps:** the requirements of whoever sets them go first and override the rest; when a new rule arrives, older pages that contradict it are fixed, not left side by side.
 - **What others expect vs. how others work:** the assistant learns what other people ask of the user, without copying their own style or habits.
 - **Formats fixed from an approved example**, not from a description: once the user approves a real deliverable, it becomes the template.
+- **Targeted edits:** when a text needs a change, only that small part is rewritten and the rest is kept, checking that the whole still makes sense, as a person would do, instead of redoing everything.
 - **Gradual review inside normal work:** after each task that touches the wiki, one or two concrete questions about a precise point, so that wrong or outdated knowledge is corrected little by little.
 - **Measured directly:** the weekly *repeated corrections* metric (the same thing corrected twice) shows whether these mechanisms work.
 
@@ -101,6 +102,7 @@ Una de las líneas principales del proyecto: un asistente solo sirve a largo pla
 - **Jerarquía de reglas y limpieza de contradicciones:** las exigencias de quien las marca van primero y mandan sobre el resto; cuando llega una regla nueva, se corrigen las páginas antiguas que la contradicen, en vez de dejarlas convivir.
 - **Lo que otros esperan frente a cómo trabajan otros:** el asistente aprende lo que otras personas piden al usuario, sin copiar su estilo ni sus costumbres.
 - **Formatos fijados a partir de un ejemplo aprobado**, no de una descripción: cuando el usuario da por buena una entrega real, esa pasa a ser la plantilla.
+- **Retoques precisos:** cuando un texto necesita un cambio, se reescribe solo esa pequeña parte y se mantiene el resto, comprobando que todo siga teniendo sentido, como lo haría una persona, en vez de rehacerlo entero.
 - **Revisión gradual dentro del trabajo normal:** después de cada tarea que toca la wiki, una o dos preguntas concretas sobre un punto preciso, para corregir poco a poco lo que esté mal o desactualizado.
 - **Se mide directamente:** la métrica semanal de *correcciones repetidas* (corregir dos veces lo mismo) dice si estos mecanismos funcionan.
 
