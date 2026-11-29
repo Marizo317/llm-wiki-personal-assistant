@@ -26,8 +26,8 @@ Over the past month I designed and implemented the system with Claude. For the n
   - a separate page of "what matters" for each part of the work, learned over time;
   - a single **starter file** that lets an LLM interview a new user and build their own assistant from scratch.
 
-## The core: rules and how memory gets corrected
-The key of the whole system is not storing information, but **correcting it well**: an assistant is only useful long-term if a correction made once is never needed again. These are the mechanisms being tested:
+## Rules and how memory gets corrected
+One of the main lines of the project: an assistant is only useful long-term if a correction made once is not needed again. These are the mechanisms being tested:
 - **Two memory layers, corrected together:** a short memory of preferences and a detailed wiki. When the user corrects something, the change goes into both and, if it is a rule, into the schema file.
 - **Rules have an explicit status:** what the user explains is *context*; it only becomes a *fixed rule* when the user says so. Each rule is dated and says where it came from.
 - **A rule hierarchy and contradiction sweeps:** the requirements of whoever sets them go first and override the rest; when a new rule arrives, older pages that contradict it are fixed, not left side by side.
@@ -58,7 +58,7 @@ Updated weekly (Friday evenings). Only method and aggregate results; no work dat
 
 | Week | Update |
 |---|---|
-| Week 0 · 29 Nov 2026 | Month 1 closed: system designed and implemented. Core in place: new rules and new ways of correcting memory (two layers corrected together, context vs. fixed rule, rule hierarchy and contradiction sweeps, formats fixed from approved examples, gradual review with concrete questions), per-area "what matters" pages, metrics folder and starter file in place. Baseline: a full report used to take several hours. Measurement starts now. |
+| Week 0 · 29 Nov 2026 | Month 1 closed: system designed and implemented. In place: new rules and new ways of correcting memory (two layers corrected together, context vs. fixed rule, rule hierarchy and contradiction sweeps, formats fixed from approved examples, gradual review with concrete questions), per-area "what matters" pages, metrics folder and starter file in place. Baseline: a full report used to take several hours. Measurement starts now. |
 
 ---
 
@@ -90,8 +90,8 @@ Durante el último mes he diseñado e implementado el sistema con Claude. Durant
   - una página de "lo que importa" para cada parte del trabajo, aprendida con el tiempo;
   - un único **archivo de arranque** que permite a un modelo entrevistar a un usuario nuevo y montarle su propio asistente desde cero.
 
-## El núcleo: las reglas y cómo se corrige la memoria
-La clave de todo el sistema no es guardar información, sino **corregirla bien**: un asistente solo sirve a largo plazo si una corrección hecha una vez no hace falta repetirla nunca. Estos son los mecanismos que se prueban:
+## Las reglas y cómo se corrige la memoria
+Una de las líneas principales del proyecto: un asistente solo sirve a largo plazo si una corrección hecha una vez no hace falta repetirla. Estos son los mecanismos que se prueban:
 - **Dos capas de memoria que se corrigen a la vez:** una memoria corta de preferencias y una wiki detallada. Cuando el usuario corrige algo, el cambio va a las dos y, si es una regla, al archivo de esquema.
 - **Las reglas tienen un estado claro:** lo que el usuario explica es *contexto*; solo pasa a ser *regla fija* cuando él lo dice. Cada regla lleva fecha y de dónde sale.
 - **Jerarquía de reglas y limpieza de contradicciones:** las exigencias de quien las marca van primero y mandan sobre el resto; cuando llega una regla nueva, se corrigen las páginas antiguas que la contradicen, en vez de dejarlas convivir.
@@ -122,4 +122,4 @@ Se actualiza cada semana (los viernes por la tarde). Solo método y resultados a
 
 | Semana | Avance |
 |---|---|
-| Semana 0 · 29 nov 2026 | Cerrado el mes 1: sistema diseñado e implementado. En marcha el núcleo: reglas nuevas y nuevas formas de corregir la memoria (dos capas que se corrigen a la vez, contexto frente a regla fija, jerarquía de reglas y limpieza de contradicciones, formatos fijados con ejemplos aprobados y revisión gradual con preguntas concretas), las páginas de "lo que importa" de cada parte del trabajo, la carpeta de métricas y el archivo de arranque. Punto de partida: un informe completo llevaba varias horas. Empieza la medición. |
+| Semana 0 · 29 nov 2026 | Cerrado el mes 1: sistema diseñado e implementado. En marcha: reglas nuevas y nuevas formas de corregir la memoria (dos capas que se corrigen a la vez, contexto frente a regla fija, jerarquía de reglas y limpieza de contradicciones, formatos fijados con ejemplos aprobados y revisión gradual con preguntas concretas), las páginas de "lo que importa" de cada parte del trabajo, la carpeta de métricas y el archivo de arranque. Punto de partida: un informe completo llevaba varias horas. Empieza la medición. |
