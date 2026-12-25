@@ -34,6 +34,10 @@ Since then I designed and implemented the system with Claude. For the next five 
 **Where I am.** I am a student with little more than a year of public projects, not a senior engineer. That is why this study shows its work: dates, versions, figures, and mistakes too.
 
 ## What makes this study different
+**The person who builds it is the person who depends on it.** I program, but my job is not in technology. I use this assistant every day in a demanding position, and when something fails I am the first to notice and the one who fixes it.
+
+**It was born from a need, not from an experiment.** My job requires having the right data at hand at all times: thousands of figures, dozens of follow-ups open at once, and many people waiting for an answer. Writing it all down by hand and remembering it is not realistic. That is why this study is not about how an AI with memory should work, but about what happens when you really need one.
+
 Other people have already used Karpathy's LLM Wiki in real settings and written about it, but almost always as **programmers** or as **technical benchmarks**. This study is aimed at a **general audience**: the key is that it can also be used by **someone who does not program**, in an ordinary job. That opens it to many more people and many more niches, not only those who work in technology, and helps bring AI to a wider public. That is why it is measured in a common, everyday job, over six months announced in advance.
 
 - **Fully auditable:** the whole process is versioned in Git, with dates (every change to rules, skills and pages), and all the data are kept, so the study can be audited and re-analysed later with new questions. This is what gives it credibility.
@@ -181,6 +185,10 @@ Desde entonces he diseñado e implementado el sistema con Claude. Durante los pr
 **En qué punto estoy.** Soy estudiante y llevo poco más de un año con proyectos públicos; no soy un ingeniero sénior. Por eso este estudio lo enseña todo: fechas, versiones, cifras y también los errores.
 
 ## En qué se diferencia este estudio
+**Quien lo construye es quien depende de él.** Programo, pero mi trabajo no es de tecnología. Uso este asistente cada día en un puesto exigente y, cuando algo falla, soy el primero que lo nota y quien lo corrige.
+
+**Nace de una necesidad, no de un experimento.** Mi trabajo me exige tener siempre los datos correctos a mano: miles de cifras, decenas de seguimientos abiertos a la vez y muchas personas esperando respuesta. Apuntarlo todo a mano y recordarlo no es realista. Por eso este estudio no cuenta cómo debería funcionar una IA con memoria, sino qué pasa cuando de verdad la necesitas.
+
 Otras personas ya han usado el LLM Wiki de Karpathy en contextos reales y lo han contado, pero casi siempre como **programadores** o como **pruebas técnicas**. Este estudio está pensado para un **público más generalista**: la clave es que lo pueda usar también **una persona que no programa**, en un trabajo corriente. Así llega a muchas más personas y a muchos más nichos, no solo a quienes se dedican a la tecnología, y ayuda a llevar la IA a un público mayor. Por eso se mide en un trabajo común, del día a día, durante seis meses anunciados desde el principio.
 
 - **Se puede auditar:** todo el proceso queda versionado en Git, con fecha (cada cambio de reglas, skills y páginas), y se conservan todos los datos, así que el estudio se puede auditar y volver a analizar más adelante con preguntas nuevas. Esto es lo que le da credibilidad.
