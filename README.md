@@ -18,7 +18,7 @@ Since then I designed and implemented the system with Claude. For the next five 
 ## Who is behind this project
 **I am passionate about AI engineering.** I don't train giant models. I design what goes around them so that an AI works well in real life: what it remembers, what it reads for each task, what it is not allowed to do, how it is checked and how it is corrected. This project is where I work on that in most depth, and where I keep learning it every day.
 
-**I started on my own and I keep teaching myself.** My first Python project went up on GitHub in June 2025. A few months later I began a university degree in data science: I have passed the first programming courses and I am now finishing scripting. I had started Harvard's CS50 and left it to learn programming formally at university. I also hold certificates in IT, networking and cybersecurity (Google, Cisco, Universidad Carlos III de Madrid). But most of what I know comes from having an idea and building it.
+**I started on my own and I keep teaching myself.** My first Python project went up on GitHub in June 2025. A few months later I began a university degree in data science: I have taken several programming courses there (two passed, scripting almost finished). I have also studied part of Harvard's CS50. I hold certificates in IT, networking and cybersecurity (Google, Cisco, Universidad Carlos III de Madrid). But most of what I know comes from having an idea and building it.
 
 **One idea runs through what I design:** rather than one AI that does everything, several small specialists, each with clear limits, and something light in front that decides who steps in.
 
@@ -165,7 +165,7 @@ Desde entonces he diseñado e implementado el sistema con Claude. Durante los pr
 ## Quién está detrás de este proyecto
 **Soy un apasionado de la ingeniería de la IA.** No entreno modelos gigantes. Diseño lo que hay alrededor para que una IA trabaje bien en la vida real: qué recuerda, qué lee en cada tarea, qué no puede hacer, cómo se comprueba y cómo se corrige. Este proyecto es donde más a fondo lo trabajo, y donde lo sigo aprendiendo cada día.
 
-**Empecé por mi cuenta y me sigo formando por mi cuenta.** Mi primer proyecto en Python está en GitHub desde junio de 2025. Unos meses después empecé el grado en ciencia de datos: tengo aprobadas las primeras asignaturas de programación y ahora estoy acabando la de scripting. Había empezado CS50, de Harvard, y lo dejé para aprender programación de manera formal en la universidad. También tengo certificados de informática, redes y ciberseguridad (Google, Cisco y Universidad Carlos III de Madrid). Pero casi todo lo que sé viene de tener una idea y construirla.
+**Empecé por mi cuenta y me sigo formando por mi cuenta.** Mi primer proyecto en Python está en GitHub desde junio de 2025. Unos meses después empecé el grado en ciencia de datos: allí he hecho varias asignaturas de programación (dos aprobadas y la de scripting casi acabada). También he estudiado parte de CS50, de Harvard. Y tengo certificados de informática, redes y ciberseguridad (Google, Cisco y Universidad Carlos III de Madrid). Pero casi todo lo que sé viene de tener una idea y construirla.
 
 **Hay una idea que se repite en lo que diseño:** en vez de una IA que lo haga todo, varios especialistas pequeños, cada uno con sus límites claros, y algo ligero delante que decide quién entra.
 
