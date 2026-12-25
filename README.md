@@ -4,7 +4,7 @@
 
 > **Status:** research in progress (29 Nov 2026 to the end of May 2027). Progress and aggregate data are published here as the work goes, every week.
 
-**This project comes from a data science student applying the scientific method to his own assistant: questions set in advance, weekly metrics and six months of measurement on a real job with real data.**
+**This project comes from a data science student with a passion for AI engineering, who designs his own assistant and applies the scientific method to it: questions set in advance, weekly metrics and six months of measurement on a real job with real data.** → [Who is behind it](#who-is-behind-this-project)
 
 ## Abstract
 This is an applied research project on **Andrej Karpathy's *LLM Wiki* pattern**: a large language model that builds and maintains its own knowledge base as plain Markdown files, instead of rediscovering everything in every conversation. The question is whether this pattern, extended with a gradual learning loop, can work as a **personal work assistant** in a real job, and how much it actually helps.
@@ -14,6 +14,24 @@ This is an applied research project on **Andrej Karpathy's *LLM Wiki* pattern**:
 **Why this study:** the idea came up on **11 November 2026**: a "digital backup" of work for an AI, a library where everything is saved and kept up to date, so that nothing is lost and you don't need new skills or prompts every time. Most people are **not yet aware of the long-term impact** of giving an AI a memory like this, nor of how important it is to **measure it with a real study** instead of judging it by first impressions.
 
 Since then I designed and implemented the system with Claude. For the next five months I will use it every day in a real job, **measuring and correcting it**, to complete half a year of work. All work data is private; only the method and the results will be shared.
+
+## Who is behind this project
+**I am passionate about AI engineering.** I don't train giant models. I design what goes around them so that an AI works well in real life: what it remembers, what it reads for each task, what it is not allowed to do, how it is checked and how it is corrected. This project is where I work on that in most depth, and where I keep learning it every day.
+
+**I started on my own and I keep teaching myself.** My first Python project went up on GitHub in June 2025. A few months later I began a university degree in data science: I have passed the first programming courses and I am now finishing scripting. I had started Harvard's CS50 and left it to learn programming formally at university. I also hold certificates in IT, networking and cybersecurity (Google, Cisco, Universidad Carlos III de Madrid). But most of what I know comes from having an idea and building it.
+
+**One idea runs through what I design:** rather than one AI that does everything, several small specialists, each with clear limits, and something light in front that decides who steps in.
+
+| Project | The idea | Where it stands |
+|---|---|---|
+| **MoWE** (2026, this study) | A light router decides which expert opens, and each expert reads only its own pages. The inspiration is *mixture of experts*, applied to context instead of model weights | In daily use. In its first test, 54 % less to read at startup than my previous version |
+| **[TRIDENT](https://github.com/Marizo317/trident-agent-security)** (2026) | Security for AI agents from the outside: three isolated guards that do not know about each other; if one fails, everything stops | Design finished and documented. No code published yet |
+| **Onyx Vision** (2025, private repository) | A fast detector watches the video, a vision-language model describes the scene, and a small classifier that I fine-tuned rates the risk | Working prototype. By my own measurements, describing a scene went from 16 s to about 0.8 s |
+| **Two assistants built on Claude** (2026, private repositories) | One answers questions about my projects behind five layers of protection; the other writes and publishes bilingual posts | Built and deployed on my own |
+
+**What is mine and what is not.** The LLM Wiki pattern is Andrej Karpathy's. Building on it, the MoWE architecture, the rules, the way of measuring and every final decision are mine. I build together with AI: Claude writes much of the text and the code, and I set the direction, test it, correct it and decide. Knowing how to do that well is exactly the skill this project trains.
+
+**Where I am.** I am a student with little more than a year of public projects, not a senior engineer. That is why this study shows its work: dates, versions, figures, and mistakes too.
 
 ## What makes this study different
 Other people have already used Karpathy's LLM Wiki in real settings and written about it, but almost always as **programmers** or as **technical benchmarks**. This study is aimed at a **general audience**: the key is that it can also be used by **someone who does not program**, in an ordinary job. That opens it to many more people and many more niches, not only those who work in technology, and helps bring AI to a wider public. That is why it is measured in a common, everyday job, over six months announced in advance.
@@ -133,7 +151,7 @@ Updated weekly (Friday evenings). Only method and aggregate results; no work dat
 
 > **Estado:** investigación en curso (del 29-11-26 a finales de mayo de 2027). El avance y los datos agregados se publican aquí conforme se trabaja, cada semana.
 
-**Este proyecto nace desde el perfil de un estudiante de ciencia de datos que aplica el método científico a su propio asistente: preguntas fijadas de antemano, métricas semanales y seis meses de medición sobre un trabajo real con datos reales.**
+**Este proyecto nace desde el perfil de un estudiante de ciencia de datos apasionado de la ingeniería de la IA, que diseña su propio asistente y le aplica el método científico: preguntas fijadas de antemano, métricas semanales y seis meses de medición sobre un trabajo real con datos reales.** → [Quién está detrás](#quién-está-detrás-de-este-proyecto)
 
 ## Resumen
 Este es un proyecto de investigación aplicada sobre el **patrón *LLM Wiki* de Andrej Karpathy**: un modelo de lenguaje que construye y mantiene su propia base de conocimiento en archivos de texto (Markdown), en vez de redescubrirlo todo en cada conversación. La pregunta es si este patrón, ampliado con un ciclo de aprendizaje gradual, puede funcionar como **asistente personal de trabajo** en un trabajo real, y cuánto ayuda de verdad.
@@ -143,6 +161,24 @@ Este es un proyecto de investigación aplicada sobre el **patrón *LLM Wiki* de 
 **Por qué este estudio:** la idea surgió el **11 de noviembre de 2026**: un "respaldo digital" del trabajo para una IA, una biblioteca donde todo queda guardado y al día, para que no se pierda nada y no haga falta crear skills ni prompts nuevos cada vez. La mayoría de la gente **todavía no es consciente del impacto a largo plazo** de darle a una IA una memoria así, ni de lo importante que es **medirlo con un estudio real** en vez de juzgarlo por la primera impresión.
 
 Desde entonces he diseñado e implementado el sistema con Claude. Durante los próximos cinco meses lo usaré cada día en un trabajo real, **midiéndolo y corrigiéndolo**, hasta completar medio año. Todos los datos del trabajo son privados; solo se compartirán el método y los resultados.
+
+## Quién está detrás de este proyecto
+**Soy un apasionado de la ingeniería de la IA.** No entreno modelos gigantes. Diseño lo que hay alrededor para que una IA trabaje bien en la vida real: qué recuerda, qué lee en cada tarea, qué no puede hacer, cómo se comprueba y cómo se corrige. Este proyecto es donde más a fondo lo trabajo, y donde lo sigo aprendiendo cada día.
+
+**Empecé por mi cuenta y me sigo formando por mi cuenta.** Mi primer proyecto en Python está en GitHub desde junio de 2025. Unos meses después empecé el grado en ciencia de datos: tengo aprobadas las primeras asignaturas de programación y ahora estoy acabando la de scripting. Había empezado CS50, de Harvard, y lo dejé para aprender programación de manera formal en la universidad. También tengo certificados de informática, redes y ciberseguridad (Google, Cisco y Universidad Carlos III de Madrid). Pero casi todo lo que sé viene de tener una idea y construirla.
+
+**Hay una idea que se repite en lo que diseño:** en vez de una IA que lo haga todo, varios especialistas pequeños, cada uno con sus límites claros, y algo ligero delante que decide quién entra.
+
+| Proyecto | La idea | Cómo está |
+|---|---|---|
+| **MoWE** (2026, este estudio) | Un cerebro ligero decide qué experto se abre, y cada experto lee solo sus páginas. Se inspira en los modelos *mixture of experts*, pero aplicado al contexto en lugar de a los pesos del modelo | En uso diario. En su primera prueba, un 54 % menos de lectura al arrancar que mi versión anterior |
+| **[TRIDENT](https://github.com/Marizo317/trident-agent-security)** (2026) | Seguridad para agentes de IA desde fuera: tres guardianes aislados que no se conocen entre sí; si uno falla, se para todo | Diseño terminado y documentado. Aún sin código publicado |
+| **Onyx Vision** (2025, repositorio privado) | Un detector rápido vigila el vídeo, un modelo de visión y lenguaje describe la escena y un clasificador pequeño, que ajusté yo, valora el riesgo | Prototipo funcional. Según mis mediciones, describir una escena pasó de 16 s a unos 0,8 s |
+| **Dos asistentes con Claude** (2026, repositorios privados) | Uno responde sobre mis proyectos detrás de cinco capas de protección; el otro escribe y publica artículos en dos idiomas | Hechos y desplegados por mi cuenta |
+
+**Qué es mío y qué no.** El patrón LLM Wiki es de Andrej Karpathy. Sobre esa base, la arquitectura MoWE, las reglas, la forma de medir y todas las decisiones finales son mías. Construyo junto a la IA: Claude escribe buena parte del texto y del código, y yo marco el rumbo, pruebo, corrijo y decido. Saber hacer eso bien es justo la habilidad que entrena este proyecto.
+
+**En qué punto estoy.** Soy estudiante y llevo poco más de un año con proyectos públicos; no soy un ingeniero sénior. Por eso este estudio lo enseña todo: fechas, versiones, cifras y también los errores.
 
 ## En qué se diferencia este estudio
 Otras personas ya han usado el LLM Wiki de Karpathy en contextos reales y lo han contado, pero casi siempre como **programadores** o como **pruebas técnicas**. Este estudio está pensado para un **público más generalista**: la clave es que lo pueda usar también **una persona que no programa**, en un trabajo corriente. Así llega a muchas más personas y a muchos más nichos, no solo a quienes se dedican a la tecnología, y ayuda a llevar la IA a un público mayor. Por eso se mide en un trabajo común, del día a día, durante seis meses anunciados desde el principio.
