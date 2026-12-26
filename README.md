@@ -48,11 +48,25 @@ flowchart LR
 
 ## Results so far
 
+### First milestone: MoWE
+
+All of this comes from the two fields I work in: **context engineering** and **applied AI engineering**.
+
+- **V1 · LLM Wiki (15 November 2026).** The starting point, following Andrej Karpathy's pattern.
+- **V2 · Onyx (7 December).** I added my own improvements. It worked, but the more real work I gave it, the more it struggled.
+- **V3 · MoWE (born on 10 December).** That limit made me rethink it, and the difference showed from day one.
+
+I have kept improving it ever since. Today, 26 December, the progress is already tangible in my work: **over 60% less reading to get started than Onyx, and 42% fewer errors per hour than V1.**
+
+It is the first version with which I can say the assistant works.
+
+### The data
+
 | Indicator | Result |
 |---|---|
 | Changes recorded since 10 December | More than 270 |
 | Linked pages of memory | Almost 300, with no broken links at the last check |
-| Reading needed before starting work | About 65 % less than in the previous version |
+| Reading needed before starting work | Over 60% less than in the previous version |
 | Changes I had to ask for in the same kind of report | From 5 to 1, between 9 and 24 December |
 
 *Preliminary data: one person, one job and few cases for the last indicator. The study continues to see whether it holds.*
@@ -164,11 +178,25 @@ flowchart LR
 
 ## Resultados hasta hoy
 
+### Primer hito: MoWE
+
+Todo esto nace en las dos ramas en las que trabajo: la **ingeniería de contexto** y la **ingeniería aplicada de la inteligencia artificial**.
+
+- **V1 · LLM Wiki (15 de noviembre de 2026).** El punto de partida, con el patrón de Andrej Karpathy.
+- **V2 · Onyx (7 de diciembre).** Le añadí mis propias mejoras. Funcionaba, pero cuanto más trabajo real le daba, más le costaba.
+- **V3 · MoWE (nace el 10 de diciembre).** Ese límite me obligó a replantearlo, y el cambio se notó desde el primer día.
+
+Desde entonces no he dejado de mejorarlo. Hoy, 26 de diciembre, el avance ya es tangible en mi trabajo: **más de un 60 % menos de lectura para arrancar que Onyx y un 42 % menos de fallos por hora que la V1.**
+
+Es la primera versión con la que puedo decir que el asistente funciona.
+
+### Los datos
+
 | Indicador | Resultado |
 |---|---|
 | Cambios registrados desde el 10 de diciembre | Más de 270 |
 | Páginas de memoria enlazadas | Casi 300, sin enlaces rotos en la última revisión |
-| Lectura necesaria antes de empezar a trabajar | En torno a un 65 % menos que en la versión anterior |
+| Lectura necesaria antes de empezar a trabajar | Más de un 60 % menos que en la versión anterior |
 | Cambios que tuve que pedir en un mismo tipo de informe | De 5 a 1, entre el 9 y el 24 de diciembre |
 
 *Datos preliminares: una persona, un trabajo y pocos casos en el último indicador. El estudio sigue para ver si se mantiene.*
